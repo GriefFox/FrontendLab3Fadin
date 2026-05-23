@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body{display:grid;place-items:center;height:100vh;margin:0;overflow:hidden}
+    #circle{position:fixed;width:60px;height:60px;border-radius:50%;background:blue;pointer-events:none;transform:translate(-50%,-50%)}
+    p{color:#888;font-family:sans-serif}
+  </style>
+</head>
+<body>
+  <div id="circle"></div>
+  <p>Двигайте мышью по странице</p>
+  <script>
+    const circle = document.querySelector("#circle");
+    document.onmousemove = ({clientX, clientY}) => {
+      Object.assign(circle.style, {left: `${clientX}px`, top: `${clientY}px`});
+    };
+  </script>
+</body>
+</html>

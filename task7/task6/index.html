@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{display:flex;flex-direction:column;align-items:center;background:white;font-family:sans-serif}
+    .wrapper{width:min(100%,860px)}
+    .logo{padding:20px;text-align:center;font-size:24px;font-weight:700}
+    nav{display:flex;justify-content:center;gap:20px;padding:12px 20px;background:#e8e8e8}
+    a{color:#5c35cc;font-size:14px;text-decoration:none}
+    a:hover{text-decoration:underline}
+    .hero,.column,footer{background:#e8e8e8;color:#555;text-align:center}
+    .hero{margin:16px 0;padding:40px 20px;font-size:15px}
+    .columns{display:flex;gap:16px;margin-bottom:16px}
+    .column{flex:1;padding:40px 16px;font-size:14px}
+    footer{width:100%;padding:16px;font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <header class="logo">Логотип</header>
+    <nav>
+      <a href="#">Домой</a>
+      <a href="#">Товары</a>
+      <a href="#">Услуги</a>
+      <a href="#">О нас</a>
+      <a href="#">Контакты</a>
+    </nav>
+    <main>
+      <div class="hero">Характеристика</div>
+      <div class="columns">
+        <div class="column">Колонка 1</div>
+        <div class="column">Колонка 2</div>
+        <div class="column">Колонка 3</div>
+      </div>
+    </main>
+    </div>
+  <footer>© MEPHI 2026</footer>
+</body>
+</html>

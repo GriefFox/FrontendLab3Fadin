@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body{display:grid;place-items:center;min-height:100vh;margin:0;font-family:sans-serif}
+    .calc{width:280px;padding:20px;border-radius:12px}
+    #display{box-sizing:border-box;width:100%;margin-bottom:12px;padding:10px;border:1px solid;border-radius:6px;font-size:28px;text-align:right}
+    .buttons{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+    button{padding:14px;border-radius:8px;font-size:18px;cursor:pointer}
+    .eq{grid-column:span 2}
+  </style>
+</head>
+<body>
+  <div class="calc">
+    <input id="display" type="text" value="0" readonly>
+    <div class="buttons">
+      <button onclick="calc.input('(')">(</button>
+      <button onclick="calc.input(')')">)</button>
+      <button onclick="calc.clear()">C</button>
+      <button onclick="calc.input('/')">/</button>
+      <button onclick="calc.input('7')">7</button>
+      <button onclick="calc.input('8')">8</button>
+      <button onclick="calc.input('9')">9</button>
+      <button onclick="calc.input('*')">*</button>
+      <button onclick="calc.input('4')">4</button>
+      <button onclick="calc.input('5')">5</button>
+      <button onclick="calc.input('6')">6</button>
+      <button onclick="calc.input('-')">-</button>
+      <button onclick="calc.input('1')">1</button>
+      <button onclick="calc.input('2')">2</button>
+      <button onclick="calc.input('3')">3</button>
+      <button onclick="calc.input('+')">+</button>
+      <button onclick="calc.input('0')">0</button>
+      <button class="eq" onclick="calc.evaluate()">=</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body{display:grid;place-items:center;height:100vh;margin:0;font-family:sans-serif}
+    .label{display:none;font-size:48px;font-weight:700}
+    @media (min-width:1024px){.desktop{display:block}}
+    @media (min-width:768px) and (max-width:1023px){.tablet{display:block}}
+    @media (max-width:767px){.mobile{display:block}}
+  </style>
+</head>
+<body>
+  <span class="label desktop">Desktop</span>
+  <span class="label tablet">Tablet</span>
+  <span class="label mobile">Mobile</span>
+</body>
+</html>
